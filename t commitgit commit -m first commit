@@ -1,0 +1,8 @@
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+filter.lfs.clean=git-lfs clean -- %f
+safe.directory=I:/HTML/CSS_Project
+safe.directory=I:/HTML/CSS_Project
+user.name=bhartimandlik26
+user.email=bhartimandlik26@gmail.com
